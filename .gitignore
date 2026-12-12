@@ -1,0 +1,18 @@
+# python generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# venv
+.venv
+*.ipynb
+*.ipynb_checkpoints/
+# os / tooling
+.DS_Store
+node_modules/
+
+# manim render cache
+posts/*/assets/media/

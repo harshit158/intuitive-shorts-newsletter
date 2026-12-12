@@ -1,6 +1,6 @@
 <p align="center">
   <br>
-  <img  src=shorts/docs/logo_new2.gif width=600>
+  <img  src=archive/intuitive-shorts/docs/logo_new2.gif width=600>
   </br>
 </p>
 
@@ -45,6 +45,21 @@ This is the companion repository of my Substack Newsletter - **[Intuitive Shorts
 
 15. **[Short #15 | Postel's Law in Software Engineering](https://intuitiveshorts.substack.com/p/15-postels-law-in-software-engineering)**
 
+
+## 🗂 Repo layout
+
+```
+paths/<path>/CURRICULUM.md     a path (roadmap): ordered dots, core insights, status
+notes/<path>/day-NN.md         daily Substack Notes; notes/standalone/ for one-offs
+posts/0NN-<slug>/              published posts: post.md + assets unique to that post
+posts/week-NN-<slug>/          drafts not yet numbered
+assets/dots/<dot-id>/          <dot-id>.svg + .png + .gif, from intuitive-dots-frontend (make dot ID=<dot-id> SVG=…)
+assets/cover/                  brand covers (frontend scripts/homepage-gif.mjs)
+templates/                     note and post starting points
+archive/                       Intuitive Shorts images, retired Motion Canvas project
+```
+
+Notes and posts name their dot in frontmatter (`dot:` / `dots:`) and link to its media instead of copying it.
 
 ## 📧 Subscribe
 
