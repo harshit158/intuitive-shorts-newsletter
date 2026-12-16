@@ -21,7 +21,7 @@ Core insight: the concrete number or mechanism this note must land (from CURRICU
      No headings, no code blocks, no tables. Use × ≈ → ÷ in formulas.
      The feed truncates after about six lines, so the tag and hook carry the note. -->
 
-⚙ Inference Engineering · Week N ●○○○○○○ · NN/63
+⚙ Inference Engineering · Day NN
 
 **Hook. One line that states the surprise or the question.**
 
@@ -31,4 +31,4 @@ One idea per paragraph, one or two sentences each.
 
 So-what: why an engineer serving a model should care.
 
-← NN-1/63 Previous title · → NN+1/63 Next title
+← Day NN-1: Previous title · → Day NN+1: Next title

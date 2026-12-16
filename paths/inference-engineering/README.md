@@ -37,7 +37,7 @@ Every day in `CURRICULUM.md` has a core insight: one concrete number or mechanis
 ## Writing a day
 
 1. Copy `templates/note.md` to `notes/inference-engineering/day-NN.md`.
-2. Fill in the frontmatter, series tag line (`⚙ Inference Engineering · Week N ●○○○○○○ · NN/63`), core insight, hook, concept and so-what. Notes supports bold, italic, links, bullet lists and block quotes only, so formulas use `× ≈ →` in plain text and code lives in the animation.
+2. Fill in the frontmatter, series tag line (`⚙ Inference Engineering · Day NN`), core insight, hook, concept and so-what. A note shows only its day number: never a week number, a position in the week or a total, because the curriculum can grow or shrink. Notes supports bold, italic, links, bullet lists and block quotes only, so formulas use `× ≈ →` in plain text and code lives in the animation.
 3. Check that the note only relies on concepts from earlier days.
 4. Build the dot's diagram in the frontend, then publish it there with `make dot ID=<dot-id> SVG=share/<dot-id>/diagrams/<name>.svg`.
 5. Update the row in `CURRICULUM.md`.

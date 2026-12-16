@@ -1,7 +1,7 @@
 ---
 path: inference-engineering
 day: 1
-dot: 
+dot: training-vs-inference
 status: drafted
 published:
 url:
@@ -16,7 +16,7 @@ Core insight: training covers a 2k-token sequence in 1 parallel pass; generating
 
 ## Note
 
-⚙ Inference Engineering · Week 1 ●○○○○○○ · 1/63
+⚙ Inference Engineering · Day 1
 
 **Training sees the whole sentence at once. Inference has to earn every word.**
 
@@ -26,8 +26,14 @@ Inference has no target. Token t+1 does not exist until token t has been sampled
 
 > Training: 2,000 tokens in 1 pass. Inference: 2,000 tokens in 2,000 dependent passes.
 
-Each inference pass is cheaper, with no backward and no optimiser. But each one pushes a single new row through every weight matrix in the model, and a GPU built for wide matrix multiplies sits mostly idle doing it. Week 2 puts a number on how idle.
+Each inference pass is cheaper, with no backward and no optimiser. But each one pushes a single new row through every weight matrix in the model, and a GPU built for wide matrix multiplies sits mostly idle doing it. A later note puts a number on how idle.
 
 That flip, from a few wide steps to many thin ones, is why serving needs its own engineering.
 
-→ 2/63 tomorrow: prefill vs decode
+→ Day 2 tomorrow: prefill vs decode
+
+## Media
+
+Attach to the note (not part of the pasted text):
+
+![Training vs inference](../../assets/dots/training-vs-inference/training-vs-inference.gif)
