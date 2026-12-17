@@ -50,7 +50,7 @@ This is the companion repository of my Substack Newsletter - **[Intuitive Shorts
 
 ```
 paths/<path>/CURRICULUM.md     a path (roadmap): ordered dots, core insights, status
-notes/<path>/day-NN.md         daily Substack Notes; notes/standalone/ for one-offs
+notes/<path>/day-NN/           one daily Substack Note: day-NN.md + media unique to it; notes/standalone/ for one-offs
 posts/0NN-<slug>/              published posts: post.md + assets unique to that post
 posts/week-NN-<slug>/          drafts not yet numbered
 assets/dots/<dot-id>/          <dot-id>.svg + .png + .gif, from intuitive-dots-frontend (make dot ID=<dot-id> SVG=…)
@@ -59,7 +59,7 @@ templates/                     note and post starting points
 archive/                       Intuitive Shorts images, retired Motion Canvas project
 ```
 
-Notes and posts name their dot in frontmatter (`dot:` / `dots:`) and link to its media instead of copying it.
+Notes and posts name their dot in frontmatter (`dot:` / `dots:`) and link to its media instead of copying it. Media made for one note only (a carousel, say) sits in that note's folder, next to its `day-NN.md`.
 
 ## 📧 Subscribe
 

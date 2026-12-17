@@ -1,7 +1,7 @@
 ---
 path: inference-engineering   # or leave empty for a standalone note
 day: NN
-dot:                          # id in intuitive-dots-frontend/src/dots/; media in assets/dots/<dot>/
+dot:                          # id in intuitive-dots-frontend/src/dots/; media in assets/dots/<dot>/, or beside this file if unique to the note
 status: planned               # planned | drafted | published
 published:                    # YYYY-MM-DD
 url:

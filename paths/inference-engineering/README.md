@@ -26,17 +26,17 @@ The full day-by-day list and status is in [CURRICULUM.md](CURRICULUM.md).
 
 ```
 paths/inference-engineering/CURRICULUM.md      the plan: every day, its core insight, status
-notes/inference-engineering/day-NN.md          daily note text
+notes/inference-engineering/day-NN/            day-NN.md (the note) + media unique to it, e.g. carousel images
 posts/week-NN-<slug>/post.md                   weekly consolidated post (renamed 0NN-<slug> once published)
 assets/dots/<dot-id>/                          <dot-id>.svg, .png, .gif, from the frontend's `make dot`
 templates/note.md, templates/weekly-post.md    starting points
 ```
 
-Every day in `CURRICULUM.md` has a core insight: one concrete number or mechanism the note must land and the animation must make visible. Animations are dots in `intuitive-dots-frontend`; a note names its dot in frontmatter (`dot:`) and posts `assets/dots/<dot-id>/<dot-id>.gif` (or `.png` for a static dot).
+Every day in `CURRICULUM.md` has a core insight: one concrete number or mechanism the note must land and the animation must make visible. Animations are dots in `intuitive-dots-frontend`; a note names its dot in frontmatter (`dot:`) and posts `assets/dots/<dot-id>/<dot-id>.gif` (or `.png` for a static dot). Media made for one note only, such as a carousel of images, lives in the note's own folder beside `day-NN.md`, not in `assets/dots/`: `make dot` keeps only one diagram per dot folder and deletes the rest.
 
 ## Writing a day
 
-1. Copy `templates/note.md` to `notes/inference-engineering/day-NN.md`.
+1. Copy `templates/note.md` to `notes/inference-engineering/day-NN/day-NN.md`.
 2. Fill in the frontmatter, series tag line (`⚙ Inference Engineering · Day NN`), core insight, hook, concept and so-what. A note shows only its day number: never a week number, a position in the week or a total, because the curriculum can grow or shrink. Notes supports bold, italic, links, bullet lists and block quotes only, so formulas use `× ≈ →` in plain text and code lives in the animation.
 3. Check that the note only relies on concepts from earlier days.
 4. Build the dot's diagram in the frontend, then publish it there with `make dot ID=<dot-id> SVG=share/<dot-id>/diagrams/<name>.svg`.

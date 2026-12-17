@@ -36,4 +36,4 @@ That flip, from a few wide steps to many thin ones, is why serving needs its own
 
 Attach to the note (not part of the pasted text):
 
-![Training vs inference](../../assets/dots/training-vs-inference/training-vs-inference.gif)
+![Training vs inference](../../../assets/dots/training-vs-inference/training-vs-inference.gif)
